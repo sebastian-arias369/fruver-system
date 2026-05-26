@@ -1,0 +1,11 @@
+# Flutter
+.dart_tool/
+.packages
+build/
+
+# Node
+node_modules/
+.env
+
+# VS Code
+.vscode/
